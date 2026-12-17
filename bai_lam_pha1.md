@@ -3,7 +3,7 @@
 - **Mã đề:** 08
 - **Họ tên:** Nghiêm Đình Bình
 - **Lớp:** CNTT1
-- **Link repository:**
+- **Link repository:** https://github.com/htsw01102007/HN-K25-CNTT1_CTDL-GT_H01
 - **Hệ điều hành (Windows/macOS):** Windows/macOS
 - **Phiên bản Python (gõ `python --version`):** Python 3.15.2
 
